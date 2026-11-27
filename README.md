@@ -1,4 +1,4 @@
-# truevaluerankings-com
+# True Value Rankings
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-truevaluerankings-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://truevaluerankings.com/
+True Value Rankings (TVR) is a cryptocurrency education and analysis platform that provides rankings, portfolio tools, and a research journal to help individual investors, institutions, and governments evaluate crypto projects based on fundamental metrics such as economic model, security, adoption, privacy, liquidity, and regulatory environment. The service offers free and premium access, allowing users to customize metric weights and compare holdings without offering price predictions or financial advice.
+
+**Areas:** Cryptocurrency · Education · Analysis · Rankings · Portfolio · Research
+
+## True Value Rankings on APIs.io
+
+Everything profiled for True Value Rankings is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/truevaluerankings-com/](https://apis.io/providers/truevaluerankings-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [True Value Rankings API](https://apis.io/apis/truevaluerankings-com/truevaluerankings-com-api/) — True Value Rankings API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-27); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [GetApiPricesResponse](https://apis.io/schemas/truevaluerankings-com/truevaluerankings-com-get-api-prices-response/)
+- [PostPremiumCustomRankingRequest](https://apis.io/schemas/truevaluerankings-com/truevaluerankings-com-post-premium-custom-ranking-request/)
+- [PostPremiumPortfolioAnalysisRequest](https://apis.io/schemas/truevaluerankings-com/truevaluerankings-com-post-premium-portfolio-analysis-request/)
+- [PostPremiumScoreHistoryRequest](https://apis.io/schemas/truevaluerankings-com/truevaluerankings-com-post-premium-score-history-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Truevaluerankings Com Context](https://apis.io/jsonld/truevaluerankings-com/truevaluerankings-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [True Value Rankings API Rules](https://apis.io/rules/truevaluerankings-com/truevaluerankings-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [True Value Rankings Domain Security](https://apis.io/security/truevaluerankings-com/truevaluerankings-com-domain-security/)
+- [True Value Rankings Vulnerability Disclosure](https://apis.io/security/truevaluerankings-com/truevaluerankings-com-vulnerability-disclosure/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [True Value Rankings Rate Limits](https://apis.io/rate-limits/truevaluerankings-com/truevaluerankings-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://truevaluerankings.com/)
+- [API reference](https://truevaluerankings.com/developers.html)
+- [Privacy policy](https://truevaluerankings.com/methodology/privacy-fungibility.html)
+- [GitHub](https://github.com/TrueValueRankings)
+
+## API Evangelist rating
+
+**Kin Score 38.5** — thin · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 51.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 40.0 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 8.5 |
+
+**Agent readiness 24.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 20.6** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/truevaluerankings-com/](https://apis.io/providers/truevaluerankings-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for True Value Rankings: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/truevaluerankings-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
